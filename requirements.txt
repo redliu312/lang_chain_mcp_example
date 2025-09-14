@@ -1,0 +1,7 @@
+langchain-mcp-adapters>=0.1.9
+langchain-core>=0.3.0
+langgraph>=0.2.0
+langchain-openai>=0.2.0
+fastmcp>=1.9.1
+mcp>=1.9.1
+python-dotenv>=1.0.0
